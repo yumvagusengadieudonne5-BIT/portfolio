@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#101722"/>
+  <path d="M120 360h120l70-90 80 50 90-140 70 40 80-70" stroke="#3ee0c5" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120 360h560" stroke="#8eaaef" stroke-opacity="0.5"/>
+  <circle cx="240" cy="360" r="8" fill="#8eaaef"/>
+  <circle cx="310" cy="270" r="8" fill="#3ee0c5"/>
+  <circle cx="390" cy="320" r="8" fill="#8eaaef"/>
+  <circle cx="480" cy="180" r="8" fill="#3ee0c5"/>
+  <circle cx="550" cy="220" r="8" fill="#d5deea"/>
+  <circle cx="630" cy="150" r="8" fill="#3ee0c5"/>
+  <text x="56" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="2" fill="#9eb0c8">OPPORTUNITIES · CONCEPT</text>
+</svg>

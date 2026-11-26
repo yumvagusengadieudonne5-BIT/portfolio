@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#07090d"/>
+  <circle cx="980" cy="120" r="220" fill="#3ee0c5" fill-opacity="0.12"/>
+  <circle cx="160" cy="560" r="180" fill="#8eaaef" fill-opacity="0.1"/>
+  <rect x="72" y="72" width="64" height="64" rx="16" stroke="#3ee0c5"/>
+  <path d="M90 90h22c12 0 20 8 20 20s-9 21-21 21h-10v16H90V90zm8 8v22h12c6 0 10-4 10-11s-5-11-11-11H98z" fill="#3ee0c5"/>
+  <text x="72" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#edf1f7">Dieudonne</text>
+  <text x="72" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="32" fill="#3ee0c5">Building technology. Solving problems. Creating impact.</text>
+  <text x="72" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#a9b4c7">BIT student · University of Rwanda · Kigali</text>
+</svg>

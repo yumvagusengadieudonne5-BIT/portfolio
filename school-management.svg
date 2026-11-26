@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#101722"/>
+  <rect x="90" y="78" width="280" height="150" rx="16" stroke="#8eaaef" stroke-width="3"/>
+  <rect x="430" y="78" width="280" height="150" rx="16" stroke="#3ee0c5" stroke-width="3"/>
+  <rect x="260" y="292" width="280" height="130" rx="16" stroke="#d5deea" stroke-opacity="0.7" stroke-width="3"/>
+  <path d="M230 228v64M570 228v40M400 292v-24" stroke="#8eaaef" stroke-opacity="0.8"/>
+  <path d="M118 124h150M118 156h110M118 188h80M458 124h150M458 156h120M288 338h180M288 372h120" stroke="#3ee0c5" stroke-width="6" stroke-linecap="round"/>
+  <text x="56" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="2" fill="#9eb0c8">DATABASE · ERD · SQL</text>
+</svg>

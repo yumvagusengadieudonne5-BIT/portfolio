@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <rect width="640" height="800" fill="#101722"/>
+  <circle cx="470" cy="160" r="180" fill="#3ee0c5" fill-opacity="0.08"/>
+  <circle cx="140" cy="680" r="200" fill="#8eaaef" fill-opacity="0.08"/>
+  <g opacity="0.4" stroke="#8eaaef">
+    <path d="M40 120h560M40 200h560M40 280h560M40 360h560M40 440h560M40 520h560M40 600h560M40 680h560"/>
+    <path d="M80 40v720M160 40v720M240 40v720M320 40v720M400 40v720M480 40v720M560 40v720"/>
+  </g>
+  <circle cx="320" cy="360" r="168" stroke="#3ee0c5" stroke-opacity="0.55"/>
+  <circle cx="320" cy="360" r="214" stroke="#8eaaef" stroke-opacity="0.35" stroke-dasharray="6 10"/>
+  <path d="M248 250h92c58 0 100 40 100 102 0 64-44 108-106 108h-48V558h-38V250zm38 36v136h50c38 0 64-26 64-68s-26-68-66-68h-48z" fill="#edf1f7"/>
+  <rect x="72" y="688" width="168" height="36" rx="18" fill="#3ee0c5"/>
+  <text x="156" y="712" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#06221e">KIGALI · RWANDA</text>
+  <text x="72" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9eb0c8">PORTRAIT PLACEHOLDER</text>
+</svg>

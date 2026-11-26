@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#101722"/>
+  <rect x="120" y="70" width="560" height="340" rx="22" stroke="#d5deea" stroke-opacity="0.45" stroke-width="3"/>
+  <path d="M120 118h560" stroke="#d5deea" stroke-opacity="0.35"/>
+  <circle cx="156" cy="94" r="6" fill="#3ee0c5"/>
+  <circle cx="178" cy="94" r="6" fill="#8eaaef"/>
+  <circle cx="200" cy="94" r="6" fill="#d5deea" fill-opacity="0.5"/>
+  <rect x="160" y="160" width="180" height="18" rx="9" fill="#3ee0c5"/>
+  <rect x="160" y="196" width="250" height="10" rx="5" fill="#8eaaef" fill-opacity="0.7"/>
+  <rect x="160" y="218" width="210" height="10" rx="5" fill="#d5deea" fill-opacity="0.35"/>
+  <rect x="450" y="160" width="180" height="150" rx="16" stroke="#3ee0c5"/>
+  <rect x="160" y="270" width="120" height="72" rx="12" stroke="#8eaaef"/>
+  <rect x="296" y="270" width="120" height="72" rx="12" stroke="#8eaaef" stroke-opacity="0.6"/>
+  <text x="56" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="2" fill="#9eb0c8">HTML · CSS · JAVASCRIPT</text>
+</svg>

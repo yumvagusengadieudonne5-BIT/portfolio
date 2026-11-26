@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#101722"/>
+  <path d="M400 78l150 54v92c0 86-62 142-150 168-88-26-150-82-150-168v-92l150-54z" stroke="#3ee0c5" stroke-width="6"/>
+  <rect x="364" y="196" width="72" height="58" rx="10" stroke="#8eaaef" stroke-width="4"/>
+  <path d="M382 196v-22a18 18 0 0 1 36 0v22" stroke="#8eaaef" stroke-width="4"/>
+  <circle cx="400" cy="224" r="4" fill="#3ee0c5"/>
+  <path d="M400 232v12" stroke="#3ee0c5" stroke-width="4" stroke-linecap="round"/>
+  <text x="56" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="2" fill="#9eb0c8">AUTHORIZED LEARNING LAB</text>
+</svg>
