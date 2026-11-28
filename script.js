@@ -16,10 +16,11 @@
    * formEndpoint  Formspree example: "https://formspree.io/f/xxxxxxxx"
    */
   const SITE = {
-    email: "",
+    email: "yumvagusengadieudonne5@gmail.com",
     linkedin: "",
-    github: "",
-    whatsapp: "",
+    github: "https://github.com/yumvagusengadieudonne5-BIT",
+    whatsapp: "https://wa.me/250798010753",
+    phone: "+250798010753",
     cvPath: "assets/Dieudonne_CV.pdf",
     cvReady: false,
     formEndpoint: "",
@@ -37,7 +38,7 @@
 
   const THEME_KEY = "dieudonne-theme";
   const PLACEHOLDERS = {
-    email: "[Your professional email]",
+    email: "yumvagusengadieudonne5@gmail.com",
     linkedin: "[Your LinkedIn profile]",
     github: "[Your GitHub profile]",
     whatsapp: "[Your WhatsApp link]"
@@ -94,6 +95,7 @@
 
       if (valueEl) {
         if (key === "email") valueEl.textContent = ready ? raw : PLACEHOLDERS.email;
+        else if (key === "whatsapp") valueEl.textContent = SITE.phone;
         else valueEl.textContent = ready ? prettyUrl(raw) : PLACEHOLDERS[key];
       }
 
@@ -492,7 +494,9 @@
 
       const endpoint = safeHttpUrl(SITE.formEndpoint);
       if (!endpoint) {
-        setStatus("Your message is complete, but this form is not connected to an inbox yet. Add a Formspree, EmailJS, or backend URL in the SITE settings at the top of script.js. Nothing was sent.", "is-info");
+        const body = `From: ${name.value.trim()} <${email.value.trim()}>\n\n${message.value.trim()}`;
+        window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject.value.trim())}&body=${encodeURIComponent(body)}`;
+        setStatus("Opening your email app to send this message.", "is-info");
         return;
       }
 
@@ -588,7 +592,6 @@
     initProjectDialog();
     initNoteDialog();
     initForm();
-    initCv();
     initImages();
     initProgress();
     initBackToTop();
