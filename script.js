@@ -1,5 +1,5 @@
 /* Dieudonne portfolio
-   Edit personal links, the CV, and the contact form in SITE below.
+   Edit personal links and the CV in SITE below.
    Edit projects, certificates, and copy in index.html. */
 
 (() => {
@@ -10,20 +10,15 @@
    * email      example: "you@email.com"
    * linkedin   example: "https://www.linkedin.com/in/your-name"
    * github     example: "https://github.com/your-name"
-   * whatsapp   example: "https://wa.me/2507XXXXXXX"
    * cvPath     put the PDF at assets/Dieudonne_CV.pdf
    * cvReady    set true after the PDF is in place (auto-detected on a local server too)
-   * formEndpoint  Formspree example: "https://formspree.io/f/xxxxxxxx"
    */
   const SITE = {
     email: "yumvagusengadieudonne5@gmail.com",
     linkedin: "",
     github: "https://github.com/yumvagusengadieudonne5-BIT",
-    whatsapp: "https://wa.me/250798010753",
-    phone: "+250798010753",
     cvPath: "assets/Dieudonne_CV.pdf",
     cvReady: false,
-    formEndpoint: "",
     location: "Kigali, Rwanda"
   };
 
@@ -40,8 +35,7 @@
   const PLACEHOLDERS = {
     email: "yumvagusengadieudonne5@gmail.com",
     linkedin: "[Your LinkedIn profile]",
-    github: "[Your GitHub profile]",
-    whatsapp: "[Your WhatsApp link]"
+    github: "[Your GitHub profile]"
   };
 
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -95,7 +89,6 @@
 
       if (valueEl) {
         if (key === "email") valueEl.textContent = ready ? raw : PLACEHOLDERS.email;
-        else if (key === "whatsapp") valueEl.textContent = SITE.phone;
         else valueEl.textContent = ready ? prettyUrl(raw) : PLACEHOLDERS[key];
       }
 
@@ -423,105 +416,6 @@
     });
   }
 
-  function setFieldError(input, message) {
-    const field = input.closest(".field");
-    if (!field) return;
-    const error = $(".error", field);
-    if (message) {
-      input.setAttribute("aria-invalid", "true");
-      field.classList.add("is-invalid");
-      if (error) error.textContent = message;
-    } else {
-      input.removeAttribute("aria-invalid");
-      field.classList.remove("is-invalid");
-      if (error) error.textContent = "";
-    }
-  }
-
-  function setStatus(message, kind) {
-    const status = $("#form-status");
-    if (!status) return;
-    status.textContent = message;
-    status.className = `form-status ${kind}`;
-  }
-
-  function initForm() {
-    const form = $("#contact-form");
-    if (!form) return;
-    const note = $("#form-note");
-    if (note && safeHttpUrl(SITE.formEndpoint)) {
-      note.textContent = "Messages are sent through the form service connected in script.js.";
-    }
-
-    form.addEventListener("input", (event) => {
-      const target = event.target;
-      if (target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) {
-        if (target.id !== "company") setFieldError(target, "");
-      }
-    });
-
-    form.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      const name = $("#name");
-      const email = $("#email");
-      const subject = $("#subject");
-      const message = $("#message");
-      const honeypot = $("#company");
-      let valid = true;
-
-      const checks = [
-        [name, name.value.trim().length >= 2 ? "" : "Please enter your name."],
-        [email, looksLikeEmail(email.value) ? "" : "Enter a valid email address."],
-        [subject, subject.value.trim().length >= 2 ? "" : "Please add a subject."],
-        [message, message.value.trim().length >= 10 ? "" : "Please write a message of at least 10 characters."]
-      ];
-
-      checks.forEach(([input, error]) => {
-        setFieldError(input, error);
-        if (error) valid = false;
-      });
-      if (!valid) {
-        setStatus("Please fix the highlighted fields.", "is-error");
-        const firstInvalid = $(".is-invalid input, .is-invalid textarea", form);
-        if (firstInvalid) firstInvalid.focus();
-        return;
-      }
-
-      if (honeypot && honeypot.value.trim()) {
-        setStatus("The message could not be sent.", "is-error");
-        return;
-      }
-
-      const endpoint = safeHttpUrl(SITE.formEndpoint);
-      if (!endpoint) {
-        const body = `From: ${name.value.trim()} <${email.value.trim()}>\n\n${message.value.trim()}`;
-        window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject.value.trim())}&body=${encodeURIComponent(body)}`;
-        setStatus("Opening your email app to send this message.", "is-info");
-        return;
-      }
-
-      const button = $("[type='submit']", form);
-      const original = button.textContent;
-      button.disabled = true;
-      button.textContent = "Sending...";
-      try {
-        const response = await fetch(endpoint, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" }
-        });
-        if (!response.ok) throw new Error("Request failed");
-        form.reset();
-        setStatus("Message sent. Thank you — I will get back to you.", "is-success");
-      } catch (error) {
-        setStatus("The message could not be sent. Please try again, or use email once it is listed above.", "is-error");
-      } finally {
-        button.disabled = false;
-        button.textContent = original;
-      }
-    });
-  }
-
   function initCv() {
     applyCvLinks();
     document.addEventListener("click", (event) => {
@@ -591,7 +485,6 @@
     initFilters();
     initProjectDialog();
     initNoteDialog();
-    initForm();
     initImages();
     initProgress();
     initBackToTop();
